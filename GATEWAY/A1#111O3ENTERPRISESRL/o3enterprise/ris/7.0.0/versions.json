@@ -2,8 +2,9 @@
   "appVendor": "o3enterprise",
   "appID": "ris",
   "appVersion": "7.0.0",
-  "ts": "2026-12-10T09:03:00Z",
+  "ts": "2026-12-11T13:00:40Z",
   "equiv_releases": [
+    "8.8.4",
     "8.8.3",
     "8.8.0",
     "8.7.3",
