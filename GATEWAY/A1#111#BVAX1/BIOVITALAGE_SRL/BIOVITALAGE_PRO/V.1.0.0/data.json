@@ -5,9 +5,9 @@
   "results": [
     {
       "id": 448,
-      "ts": "2026-12-02T13:32:20Z",
-      "traceId": "7aba867bade05dd09477a4777098c519",
-      "workflowInstanceId": "2.16.840.1.113883.2.9.2.160.4.4.e431715317ce3aaa8780859d27b3c618d1371545739c2a30a827d5d8df050cc8.29fd25f628^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+      "ts": "2026-12-19T10:07:30Z",
+      "traceId": "487237c3ae3707c38dd2d11464588cd1",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.160.4.4.c9f8b494f223d176b51b27eb73e69392a4fa1a2aab1020234994802a472087e8.788ca5100e^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
     },
     {
       "id": 32,
