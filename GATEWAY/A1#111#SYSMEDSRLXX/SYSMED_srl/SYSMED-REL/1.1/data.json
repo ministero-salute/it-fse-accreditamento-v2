@@ -5,27 +5,27 @@
 	"results": [
 		{
 			"id": 448,
-			"ts":"2026-12-16T13:58:50Z",
-			"traceId": "948cf76d8a78be84a757582ec18eca37",
-			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.055cfc0b6b13c20b96da4cdddfa6d0d6dd60a8f64361a7360e31568ce7fca090.e977b99a54^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+			"ts":"2026-12-19T09:18:34Z",
+			"traceId": "0427bc6ce04696a2d95971c65f73c36b",
+			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.055cfc0b6b13c20b96da4cdddfa6d0d6dd60a8f64361a7360e31568ce7fca090.f0bc55275b^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
 		},
 		{
 			"id": 449,
-			"ts":"2026-12-16T13:58:57Z",
-			"traceId": "694db78dac99b25e83b1c3ac36f11cc1",
-			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.055cfc0b6b13c20b96da4cdddfa6d0d6dd60a8f64361a7360e31568ce7fca090.0c4af13cb8^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+			"ts":"2026-12-19T09:18:49Z",
+			"traceId": "0d8f1d5485e2675958353f5851691bf4",
+			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.055cfc0b6b13c20b96da4cdddfa6d0d6dd60a8f64361a7360e31568ce7fca090.ef2f68f711^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
 		},
 		{
 			"id": 450,
-			"ts":"2026-12-16T13:58:28Z",
-			"traceId": "0bec2f0ebb421e345ff894c446e640bf",
-			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.f71b281703cdcbacb36c1658e9afbc764939b4c557e19120f1d850c5b1e6e74d.84d0b4664a^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+			"ts":"2026-12-19T09:18:28Z",
+			"traceId": "380d1be555b3040b14e8d67a22689777",
+			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.f71b281703cdcbacb36c1658e9afbc764939b4c557e19120f1d850c5b1e6e74d.98f1993594^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
 		},
 		{
 			"id": 451,
-			"ts":"2026-12-16T13:58:36Z",
-			"traceId": "059c0af15d59a9b15366069614a35d87",
-			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.f71b281703cdcbacb36c1658e9afbc764939b4c557e19120f1d850c5b1e6e74d.a84378141e^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+			"ts":"2026-12-19T09:18:20Z",
+			"traceId": "84c18b2d9ebe14cea413772219fc8573",
+			"workflowInstanceId": "2.16.840.1.113883.2.9.2.10.4.4.f71b281703cdcbacb36c1658e9afbc764939b4c557e19120f1d850c5b1e6e74d.9ac310ce96^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
 		},
 		{
 			"id": 29,
