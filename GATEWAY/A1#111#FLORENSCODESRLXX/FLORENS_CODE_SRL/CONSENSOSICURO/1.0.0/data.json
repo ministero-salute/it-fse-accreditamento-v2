@@ -1,0 +1,31 @@
+{
+  "appVendor": "FLORENS_CODE_SRL",
+  "appID": "CONSENSOSICURO",
+  "appVersion": "1.0.0",
+  "results": [
+    {
+      "id": 32,
+      "ts": "2026-12-03T08:13:44Z",
+      "traceId": "c9bf29d7444f8a770ba439f4fd42b763",
+      "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+    },
+    {
+      "id": 40,
+      "ts": "2026-12-03T08:13:44Z",
+      "traceId": "952f870a938366575b02e1b946e9b1b2",
+      "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+    },
+    {
+      "id": 448,
+      "ts": "2026-12-02T08:56:17Z",
+      "traceId": "41fe1bf2c2a433ee0261376b8877ee91",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.999.4.4.ab71ccf05d1ab1bf8aedb758b20ad4d52aca9762bedeb875d15c23b5c7ed915a.92ceef8d60^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 449,
+      "ts": "2026-12-02T08:56:27Z",
+      "traceId": "c4811c8d18cf729c8d09a2b772a8377e",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.999.4.4.9f7ef837378631d8c222e57b912f4264295b21afba1f1a8b378f1e00793f8944.23c012ecd5^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    }
+  ]
+}

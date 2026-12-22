@@ -1,0 +1,37 @@
+{
+    "appVendor": "PiEmmeMed",
+    "appID": "EasyPRO",
+    "appVersion": "5.0",
+    "results": [
+        {
+            "id": 32,
+            "ts": "2026-12-11T18:00:26Z",
+            "traceId": "3b4eb54636bc16b2529f029c7221d7d2",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 40,
+            "ts": "2026-12-11T18:00:33Z",
+            "traceId": "39c018aabc2c0b4440c9afe78ace860a",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 48,
+            "ts": "2026-12-11T18:00:39Z",
+            "traceId": "",
+            "workflowInstanceId": ""
+        },
+        {
+            "id": 448,
+            "ts": "2026-12-11T18:02:56Z",
+            "traceId": "969b122f5d22f7a905e093ce529cd07e",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.3.e67e9e6068019e51166cece4849ac269bb58e16bd4600f083d1a6174cd104693.feaadd4bcb^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 449,
+            "ts": "2026-12-11T18:03:03Z",
+            "traceId": "1273ff9c549cd002965c3985e1373862",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.3.fa8fc21d50427880778caf79424074be99e44c188546a99fde9b38c2c30d5739.c4df085fe7^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        }
+    ]
+}

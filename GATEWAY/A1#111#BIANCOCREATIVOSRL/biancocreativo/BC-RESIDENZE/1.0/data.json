@@ -1,0 +1,13 @@
+{
+  "appVendor": "biancocreativo",
+  "appID": "BC-RESIDENZE",
+  "appVersion": "1.0",
+  "results": [
+    {
+      "id": 450,
+      "ts": "2026-12-03T14:51:50Z",
+      "traceId": "f871b89ce93d56f8fe70d7b9f6f7b6cb",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.120.4.4.a28db54cdd626b454dfa6d7f021eb50e01d3e207907994737de9e837525615a9.93e8966353^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    }
+  ]
+}

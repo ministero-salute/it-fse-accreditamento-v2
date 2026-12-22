@@ -1,0 +1,29 @@
+{
+  "appVendor": "SiciLink S.r.l. Semplificata",
+  "appID": "GESTIONALE-RADIOLOGIA",
+  "appVersion": "2.0",
+  "results": [
+    {
+      "id": 31,
+      "ts": "2026-12-09T18:49:57Z",
+      "traceId": "738b463374aa1e558050d87ea3bd00da"
+    },
+    {
+      "id": 39,
+      "ts": "2026-12-09T18:50:28Z",
+      "traceId": "5e9588a8e6efc8f5d62e19c76c47c8e4"
+    },
+    {
+      "id": 92,
+      "ts": "2026-12-11T13:56:15Z",
+      "traceId": "d98942ab39f1685f905c596ade56c11e",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.3cba8f0843fe1c487832d0224ce5cfb402f99d4c6264e44b3913e3154ce30692.5d9a3fd613^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    },
+    {
+      "id": 471,
+      "ts": "2026-12-11T13:50:46Z",
+      "traceId": "05eee2fb5dffcedefb5f51a7036d7149",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.190.4.4.37bddd1f840db1ae9611d54ea96967332d46af17b82119a454c4dce77ea7cf57.da6f617668^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    }
+  ]
+}

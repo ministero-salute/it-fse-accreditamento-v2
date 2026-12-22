@@ -1,0 +1,25 @@
+{
+  "appVendor": "CLINICA BAVIERA ITALIA SRL",
+  "appID": "IRIS",
+  "appVersion": "1.0.0",
+  "results": [
+    {
+      "id": 32,
+      "ts": "2026-12-09T13:13:04Z",
+      "traceId": "577cdedc3161be231f81fd2549fcb7da",
+      "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+    },
+    {
+      "id": 40,
+      "ts": "2026-12-09T13:13:06Z",
+      "traceId": "b824325bfb26ec7735f23125cea76d3c",
+      "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+    },
+    {
+      "id": 448,
+      "ts": "2026-12-09T13:13:02Z",
+      "traceId": "76dfa2081da10368329bba5171296198",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.30.4.4.08a3f85d40d4390eca532ff0a2c8bf48d1a6ad07cf8bdc1f4a757dd7989d408c.b1996c38d0^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+    }
+  ]
+}
