@@ -1,0 +1,151 @@
+{
+    "appVendor": "TC CONSULTING SRL",
+    "appID": "Gateway_FSE_GVB",
+    "appVersion": "1.0",
+    "results": [
+        {
+            "id": 29,
+            "ts": "2026-12-21T14:00:03Z",
+            "traceId": "53ebecfa6d45bb4e6e5de9ef546d0096",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 32,
+            "ts": "2026-12-21T16:10:30Z",
+            "traceId": "91a793aa7f1e4eb8c732eba93fea4f28",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 37,
+            "ts": "2026-12-21T14:07:44Z",
+            "traceId": "0bbe043b7d2728b46ddf02bda6e3d63a",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 40,
+            "ts": "2026-12-22T09:28:42Z",
+            "traceId": "d608382f3218197c3d5bbc6f431d60aa",
+            "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+        },
+        {
+            "id": 64,
+            "ts": "2026-12-21T14:10:57Z",
+            "traceId": "b5cd771b44371b0e641d4877ef980ac0",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.16dfd7306a^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 66,
+            "ts": "2026-12-21T14:15:31Z",
+            "traceId": "41293299add56126bff82357c55d6186",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.ebcd7c3895^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 67,
+            "ts": "2026-12-21T14:18:12Z",
+            "traceId": "fcbe3c1ea8342a54a1b773b1f061402e",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.045b50d2f1^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 68,
+            "ts": "2026-12-21T14:20:11Z",
+            "traceId": "f1580398661b911c15a3bfca6c4d37ba",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.a3b74c267d^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 69,
+            "ts": "2026-12-21T14:23:23Z",
+            "traceId": "b43bb7c1d33202a1c5e5097cc27edc95",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.004af156e1^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 70,
+            "ts": "2026-12-21T14:27:03Z",
+            "traceId": "5ec1f6a44fc2f0b63c464e4204b4e9ca",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.56f4b72276^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 73,
+            "ts": "2026-12-21T14:30:22Z",
+            "traceId": "7eb95137457012fea97b1efd8df1f7ef",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.2bbeef9d15^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 152,
+            "ts": "2026-12-22T09:32:02Z",
+            "traceId": "428d5e15f26be915c7e658d4a8537e3d",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.ba2f4d724a^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 154,
+            "ts": "2026-12-22T09:37:05Z",
+            "traceId": "057321629ce4fb1f0af624c9e94753a2",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.deed19234b^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 155,
+            "ts": "2026-12-22T09:42:37Z",
+            "traceId": "1d728434b5a7340ae1d02be47c0a17ac",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.e37b17a26b^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 156,
+            "ts": "2026-12-22T09:44:55Z",
+            "traceId": "cd5df129e0a52fb4798d646d2174b16a",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.316daf39f8^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 160,
+            "ts": "2026-12-22T09:51:06Z",
+            "traceId": "4dd739b156c59902381d76615acced18",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.3794e66c8a^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 161,
+            "ts": "2026-12-22T09:55:53Z",
+            "traceId": "100ee493f7b0dec16708741c4be46a15",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.a1dcf8aa50^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 162,
+            "ts": "2026-12-22T10:00:33Z",
+            "traceId": "e11defc3856b907981e8540264d9982c",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.2460526348^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 163,
+            "ts": "2026-12-22T10:02:09Z",
+            "traceId": "20536bbc1a454ece0f7ac738450a8c3d",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.7a74fc01f6^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 169,
+            "ts": "2026-12-22T10:08:29Z",
+            "traceId": "e594864dcce7902b49df2047937c7370",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.c16aabdd95^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 448,
+            "ts": "2026-12-22T10:12:54Z",
+            "traceId": "258121773cef7ca1e896c9da4a4b92ba",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.f13c744904^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 450,
+            "ts": "2026-12-21T14:33:48Z",
+            "traceId": "9cf6d992c9627746dd521d468f6b8c77",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.b24bf9768d^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 467,
+            "ts": "2026-12-21T14:36:54Z",
+            "traceId": "dce8506f8f7bb6b2c0c380cf7918b17b",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.4.1.99999.5169234a22f59f8b75caa3a0e33fb5200d1440738a73074f8194e5c904e88fb5.ed143cf554^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        },
+        {
+            "id": 468,
+            "ts": "2026-12-22T10:22:40Z",
+            "traceId": "f040bd18ce6601aea19844945ecbf94d",
+            "workflowInstanceId": "2.16.840.1.113883.2.9.99.a2730bb3e87c95f783ea3fb3908f2b318a68accec846136946470727a44cc5b1.4922bee8c1^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+        }
+    ]
+}
