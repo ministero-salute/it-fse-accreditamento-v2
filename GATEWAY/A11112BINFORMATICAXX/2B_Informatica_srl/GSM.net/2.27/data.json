@@ -1,0 +1,31 @@
+{
+    "appVendor":"2B Informatica srl",
+    "appID":"GSM.net",
+    "appVersion":"2.27",
+    "results":[
+            {
+                "id": 32,
+                "ts": "2026-12-18T13:24:01Z",
+                "traceId": "f276dd9b4def517a34e9ca8109b9a3e4",
+                "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+            },
+            {
+                "id": 40,
+                "ts": "2026-12-18T14:28:29Z",
+                "traceId": "ede1069d9b7d50dc1446c14fbaf06eff",
+                "workflowInstanceId": "UNKNOWN_WORKFLOW_ID"
+            },
+            {
+                "id":448,
+                "ts":"2026-12-19T11:52:07Z",
+                "traceId":"d0f016919e8f716397a31d75ffbd5f48",
+                "workflowInstanceId":"2.16.840.1.113883.2.9.2.190.4.4.a77e7be293cf6d5455d14bb9012b462619cb1481e4ec11d3fd06286f8372790e.d84b0226e4^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+            },
+            {
+                "id":449,
+                "ts":"2026-12-19T11:54:26Z",
+                "traceId":"83671edcbb1309914e7844c5b982bee5",
+                "workflowInstanceId":"2.16.840.1.113883.2.9.2.190.4.4.0c160c7c3c6acff962a3c71eed3408d9b73859bff3243d4c35224e89c89dfa20.5688271d19^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+            }
+        ]
+} 
