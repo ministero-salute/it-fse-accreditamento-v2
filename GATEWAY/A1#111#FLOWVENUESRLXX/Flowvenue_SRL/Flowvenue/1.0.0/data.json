@@ -899,9 +899,9 @@
     },
     {
       "id": 452,
-      "ts": "2026-12-15T18:23:26Z",
-      "traceId": "a31b81b5b9b862a1b82b5b20a5f9d2fd",
-      "workflowInstanceId": "2.16.840.1.113883.2.9.2.120.4.4.2f31a39339519137dc2b3b9c40362aee9ef27dd2e8864e9c7d9098c1c4ce0df7.0d8e4c78b5^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
+      "ts": "2026-12-18T18:07:00Z",
+      "traceId": "c44c19c0bbed62d4ccef2b99d68cce2d",
+      "workflowInstanceId": "2.16.840.1.113883.2.9.2.120.4.4.2f31a39339519137dc2b3b9c40362aee9ef27dd2e8864e9c7d9098c1c4ce0df7.7e01f6f578^^^^urn:ihe:iti:xdw:2013:workflowInstanceId"
     },
     {
       "id": 454,
